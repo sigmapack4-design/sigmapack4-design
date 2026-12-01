@@ -42,6 +42,8 @@
 | 🧭 **North Live** | Live road status & weather for GB highways — Hunza, Skardu, Gilgit, Naran | [🔗 Visit](https://live.gbadventure.vip) |
 | 🧰 **Omni Free** | Free online tools — PDF, image, office & study utilities with daily guides | [🔗 Visit](https://sigmapack4-design.github.io/omni-free/) |
 | 🏡 **Tallu Broq Ki Awaaz** | Community portal for my village — news, issues board, directory & videos | [🔗 Visit](https://sigmapack4-design.github.io/tallu-broq-awaaz/) |
+| 🧰 **ToolNest** | 1,000+ free online tools — converters, generators, calculators & developer utilities | [🔗 Visit](https://tools.gbadventure.vip) |
+| 📦 **Sigma Pack** | 1100+ tools & resources — lifetime access via a private Telegram channel | [🔗 Visit](https://sigmapack4-design.github.io/sigma-pack/) |
 
 ---
 
